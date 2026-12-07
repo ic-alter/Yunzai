@@ -3,12 +3,12 @@
   "user_id": "1165461511",
   "pet": {
     "level": 1,
-    "experience": 11,
+    "experience": 22,
     "satiety": 5,
-    "mood": 71,
+    "mood": 72,
     "health": 80,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1795483828877,
+    "satiety_decay_at": 1796569695719,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
@@ -81,30 +81,41 @@
       }
     ],
     "weight": 0,
-    "weight_decay_at": 1795480329581,
-    "health_decay_at": 1795483828877
+    "weight_decay_at": 1796560329581,
+    "health_decay_at": 1796569695719
   },
   "profile": {
-    "favorability": 2,
+    "favorability": 4,
     "weekly_contribution": 0,
-    "total_contribution": 1,
+    "total_contribution": 2,
     "last_display_name": "哦耶耶酷酷的🐶",
     "first_joined_at": 1784796191833,
-    "last_active_at": 1795483828877,
+    "last_active_at": 1796569695719,
     "daily": {
-      "date": "2026-11-24",
+      "date": "2026-12-06",
       "event_count": 0,
       "same_event_counts": {},
       "negative_shared_impact": 0
     },
     "weekly": {
-      "week": "2026-W48"
+      "week": "2026-W49"
     },
     "currency": {
-      "balance": 1712,
-      "total_earned": 1712,
+      "balance": 2212,
+      "total_earned": 2212,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1795844458335,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1712,
+          "after": 2212,
+          "meta": {
+            "date": "2026-11-28"
+          }
+        },
         {
           "time": 1794811111435,
           "type": "income",
@@ -192,13 +203,39 @@
         "first_reward_claimed": false,
         "first_fate_reward_claimed": false
       },
-      "first_interaction_reward_date": "2026-11-02"
+      "first_interaction_reward_date": "2026-11-28"
     },
     "items": {
-      "ruozhi_fate": 38,
+      "ruozhi_fate": 96,
       "nameless_ruozhi": 0
     },
     "item_ledger": [
+      {
+        "time": 1795844458336,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 66,
+        "after": 96,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 26,
+          "last_engagement_date": "2026-11-02",
+          "date": "2026-11-28"
+        }
+      },
+      {
+        "time": 1795844458334,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 28,
+        "before": 38,
+        "after": 66,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      },
       {
         "time": 1794811111456,
         "type": "income",
@@ -298,10 +335,36 @@
       }
     },
     "engagement": {
-      "last_date": "2026-11-02"
+      "last_date": "2026-11-28"
     }
   },
   "recent_events": [
+    {
+      "time": 1795844458336,
+      "user_id": "1165461511",
+      "display_name": "哦耶耶酷酷的🐶",
+      "event_id": "nickname",
+      "branch_id": "stranger",
+      "summary": "小若汁歪着脑袋看向哦耶耶酷酷的🐶，好像还不太习惯这个称呼。",
+      "effects_text": "心情+1，好感+2，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": 1,
+        "health": 0,
+        "favorability": 2,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 2212
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 28
+    },
     {
       "time": 1793632957960,
       "user_id": "1165461511",
@@ -359,12 +422,13 @@
     }
   ],
   "daily": {
-    "date": "2026-11-02",
+    "date": "2026-11-28",
     "event_count": 1,
     "bonus_event_count": 1
   },
   "processed_messages": {
-    "event:-1256848223": 1793632957956
+    "event:-1256848223": 1793632957956,
+    "event:-476651033": 1795844458332
   },
   "skin_sessions": {
     "active": null
@@ -377,14 +441,14 @@
     "migrated_at": 1784796191833
   },
   "created_at": 1784796191833,
-  "updated_at": 1795483828877,
+  "updated_at": 1796569695719,
   "production": {
     "started_at": 1785141760202,
-    "last_settled_at": 1795483828877,
+    "last_settled_at": 1796569695719,
     "accumulated_ms": 259200000,
-    "progress": 28.810831721470024,
-    "total_produced": 28,
-    "last_collected_at": 1793632957957
+    "progress": 29.304448742746622,
+    "total_produced": 56,
+    "last_collected_at": 1795844458334
   },
   "travel": {
     "unlocked_location_ids": [],

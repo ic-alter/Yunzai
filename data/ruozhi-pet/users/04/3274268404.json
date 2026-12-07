@@ -3,23 +3,57 @@
   "user_id": "3274268404",
   "pet": {
     "level": 1,
-    "experience": 21,
+    "experience": 86,
     "satiety": 5,
-    "mood": 62,
+    "mood": 37,
     "health": 80,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1795483828860,
+    "satiety_decay_at": 1796569695675,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
       "angel_turtle",
       "wink_turtle",
-      "nervous_turtle"
+      "nervous_turtle",
+      "angry_turtle"
     ],
     "level_reward_records": {},
-    "achievement_stats": {},
-    "achievement_records": {},
+    "achievement_stats": {
+      "pet_stat_drop_count:mood:40": 1,
+      "pet_stat_drop_count:mood:40:last_at": 1796344759734
+    },
+    "achievement_records": {
+      "mood_low_once": {
+        "id": "mood_low_once",
+        "name": "气鼓鼓",
+        "rarity": 2,
+        "time": 1796344759735,
+        "actor_name": "摆烂了",
+        "stat_key": "pet_stat_drop_count:mood:40",
+        "count": 1,
+        "rewards": [
+          {
+            "type": "item",
+            "item_id": "ruozhi_fate",
+            "amount": 3,
+            "message": "成就奖励：若汁之缘 ×3"
+          },
+          {
+            "type": "unlock_skin",
+            "skin_id": "angry_turtle",
+            "skin_name": "生气小若汁",
+            "message": "解锁二星皮肤「生气小若汁」。"
+          }
+        ]
+      }
+    },
     "unlock_records": [
+      {
+        "skin_id": "angry_turtle",
+        "reason": "achievement",
+        "time": 1796344759735,
+        "achievement_id": "mood_low_once"
+      },
       {
         "skin_id": "default_smile_turtle",
         "type": "starter",
@@ -46,31 +80,82 @@
         "time": 1794135408273
       }
     ],
-    "weight": 19,
-    "weight_decay_at": 1795474646564,
-    "health_decay_at": 1795483828860
+    "weight": 0,
+    "weight_decay_at": 1796554646564,
+    "health_decay_at": 1796569695675
   },
   "profile": {
-    "favorability": -8,
-    "weekly_contribution": 0,
-    "total_contribution": 1,
+    "favorability": -34,
+    "weekly_contribution": 5,
+    "total_contribution": 6,
     "last_display_name": "摆烂了",
     "first_joined_at": 1794135408273,
-    "last_active_at": 1795483828860,
+    "last_active_at": 1796569695675,
     "daily": {
-      "date": "2026-11-24",
+      "date": "2026-12-06",
       "event_count": 0,
       "same_event_counts": {},
       "negative_shared_impact": 0
     },
     "weekly": {
-      "week": "2026-W48"
+      "week": "2026-W49"
     },
     "items": {
-      "ruozhi_fate": 0,
+      "ruozhi_fate": 87,
       "nameless_ruozhi": 0
     },
-    "item_ledger": [],
+    "item_ledger": [
+      {
+        "time": 1796344759734,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 3,
+        "before": 84,
+        "after": 87,
+        "reason": "achievement_unlock",
+        "meta": {
+          "achievement_id": "mood_low_once"
+        }
+      },
+      {
+        "time": 1796344759733,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 24,
+        "before": 60,
+        "after": 84,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 67.691
+        }
+      },
+      {
+        "time": 1796101073397,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 30,
+        "after": 60,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 23,
+          "last_engagement_date": "2026-11-08",
+          "date": "2026-12-01"
+        }
+      },
+      {
+        "time": 1796101073396,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 0,
+        "after": 30,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      }
+    ],
     "item_daily": {},
     "item_migrations": {
       "fate_v1": {
@@ -81,10 +166,32 @@
       }
     },
     "currency": {
-      "balance": 500,
-      "total_earned": 500,
+      "balance": 1500,
+      "total_earned": 1500,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1796344759736,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1000,
+          "after": 1500,
+          "meta": {
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "time": 1796101073397,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 500,
+          "after": 1000,
+          "meta": {
+            "date": "2026-12-01"
+          }
+        },
         {
           "time": 1794135408276,
           "type": "income",
@@ -103,13 +210,186 @@
         "first_reward_claimed": false,
         "first_fate_reward_claimed": false
       },
-      "first_interaction_reward_date": "2026-11-08"
+      "first_interaction_reward_date": "2026-12-04"
     },
     "engagement": {
-      "last_date": "2026-11-08"
+      "last_date": "2026-12-04"
     }
   },
   "recent_events": [
+    {
+      "time": 1796344759736,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "drive_away",
+      "summary": "小若汁沉默地滚到了群聊的另一边。",
+      "effects_text": "心情-6，好感-6，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": -6,
+        "health": 0,
+        "favorability": -6,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 1500
+      },
+      "level_rewards": [],
+      "achievements": [
+        {
+          "id": "mood_low_once",
+          "name": "气鼓鼓",
+          "description": "让小若汁的心情降到 40 以下 1 次",
+          "unlocked": true,
+          "unlocked_at": 1796344759735,
+          "current_count": 1,
+          "target_count": 1,
+          "progress_text": "1 / 1",
+          "rarity": 2,
+          "rarity_stars": "⭐⭐",
+          "rarity_class": "rarity-2",
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "ruozhi_fate",
+              "amount": 3,
+              "message": "成就奖励：若汁之缘 ×3"
+            },
+            {
+              "type": "unlock_skin",
+              "skin_id": "angry_turtle",
+              "skin_name": "生气小若汁",
+              "message": "解锁二星皮肤「生气小若汁」。"
+            }
+          ],
+          "message": "达成成就「气鼓鼓」 ⭐⭐"
+        }
+      ],
+      "auto_production_collect": 24
+    },
+    {
+      "time": 1796101157398,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "light_sad",
+      "summary": "小若汁听完后有些难过。",
+      "effects_text": "心情-4，好感-4，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": -4,
+        "health": 0,
+        "favorability": -4,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1796101143119,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "light_sad",
+      "summary": "小若汁听完后有些难过。",
+      "effects_text": "心情-4，好感-4，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": -4,
+        "health": 0,
+        "favorability": -4,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1796101138224,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "light_sad",
+      "summary": "小若汁听完后有些难过。",
+      "effects_text": "心情-4，好感-4，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": -4,
+        "health": 0,
+        "favorability": -4,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1796101122416,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "light_ignore",
+      "summary": "小若汁没有理会摆烂了。",
+      "effects_text": "心情-1，好感-2，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -1,
+        "health": 0,
+        "favorability": -2,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1796101073397,
+      "user_id": "3274268404",
+      "display_name": "摆烂了",
+      "event_id": "insult",
+      "branch_id": "drive_away",
+      "summary": "小若汁沉默地滚到了群聊的另一边。",
+      "effects_text": "心情-6，好感-6，贡献+1，经验+11",
+      "effects": {
+        "satiety": 0,
+        "mood": -6,
+        "health": 0,
+        "favorability": -6,
+        "contribution": 1,
+        "experience": 11
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 1000
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 30
+    },
     {
       "time": 1794135446566,
       "user_id": "3274268404",
@@ -161,13 +441,19 @@
     }
   ],
   "daily": {
-    "date": "2026-11-08",
-    "event_count": 2,
-    "bonus_event_count": 2
+    "date": "2026-12-04",
+    "event_count": 1,
+    "bonus_event_count": 1
   },
   "processed_messages": {
     "event:-925751167": 1794135408276,
-    "event:299474070": 1794135446565
+    "event:299474070": 1794135446565,
+    "event:393601135": 1796101073395,
+    "event:-326827647": 1796101122416,
+    "event:2034990628": 1796101138222,
+    "event:-2060958731": 1796101143118,
+    "event:1282177468": 1796101157397,
+    "event:912658163": 1796344759732
   },
   "skin_sessions": {
     "active": null
@@ -180,13 +466,14 @@
     "migrated_at": 1794135408273
   },
   "created_at": 1794135408273,
-  "updated_at": 1795483828860,
+  "updated_at": 1796569695675,
   "production": {
     "started_at": 1794135408273,
-    "last_settled_at": 1795483828860,
-    "accumulated_ms": 259200000,
-    "progress": 30.026680747013167,
-    "total_produced": 0
+    "last_settled_at": 1796569695675,
+    "accumulated_ms": 224935942,
+    "progress": 23.37614495194741,
+    "total_produced": 54,
+    "last_collected_at": 1796344759733
   },
   "travel": {
     "unlocked_location_ids": [],

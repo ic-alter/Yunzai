@@ -3,12 +3,12 @@
   "user_id": "2848037891",
   "pet": {
     "level": 5,
-    "experience": 137,
+    "experience": 164,
     "satiety": 5,
     "mood": 100,
     "health": 100,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1795483829237,
+    "satiety_decay_at": 1796569696188,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
@@ -74,7 +74,8 @@
       "ruozhilai_turtle",
       "crab_turtle",
       "shidai_turtle",
-      "milk_frog_turtle"
+      "milk_frog_turtle",
+      "flushed_turtle"
     ],
     "level_reward_records": {
       "2:unlock_skin:cactus_turtle": {
@@ -109,7 +110,9 @@
     "achievement_stats": {
       "counter:gacha_draws": 299,
       "counter:gacha_five": 5,
-      "counter:gacha_unlucky_five": 1
+      "counter:gacha_unlucky_five": 1,
+      "event_branch_count:praise:proud": 1,
+      "event_branch_count:praise:proud:last_at": 1796483089924
     },
     "achievement_records": {
       "gacha_draw_1": {
@@ -339,9 +342,38 @@
             "message": "解锁四星皮肤「奶蛙小若汁」。"
           }
         ]
+      },
+      "praise_proud_once": {
+        "id": "praise_proud_once",
+        "name": "越夸越骄傲",
+        "rarity": 3,
+        "time": 1796483089926,
+        "actor_name": "代理人战争",
+        "stat_key": "event_branch_count:praise:proud",
+        "count": 1,
+        "rewards": [
+          {
+            "type": "item",
+            "item_id": "ruozhi_fate",
+            "amount": 3,
+            "message": "成就奖励：若汁之缘 ×3"
+          },
+          {
+            "type": "unlock_skin",
+            "skin_id": "flushed_turtle",
+            "skin_name": "害羞小若汁",
+            "message": "解锁三星皮肤「害羞小若汁」。"
+          }
+        ]
       }
     },
     "unlock_records": [
+      {
+        "skin_id": "flushed_turtle",
+        "reason": "achievement",
+        "time": 1796483089926,
+        "achievement_id": "praise_proud_once"
+      },
       {
         "skin_id": "milk_frog_turtle",
         "reason": "achievement",
@@ -680,30 +712,41 @@
       "ruozhilai_turtle": 0
     },
     "weight": 0,
-    "weight_decay_at": 1795478773355,
-    "health_decay_at": 1795483829237
+    "weight_decay_at": 1796558773355,
+    "health_decay_at": 1796569696188
   },
   "profile": {
     "favorability": 100,
-    "weekly_contribution": 0,
-    "total_contribution": 243,
+    "weekly_contribution": 7,
+    "total_contribution": 250,
     "last_display_name": "代理人战争",
     "first_joined_at": 1784809997772,
-    "last_active_at": 1795483829237,
+    "last_active_at": 1796569696188,
     "daily": {
-      "date": "2026-11-24",
+      "date": "2026-12-06",
       "event_count": 0,
       "same_event_counts": {},
       "negative_shared_impact": 0
     },
     "weekly": {
-      "week": "2026-W48"
+      "week": "2026-W49"
     },
     "currency": {
-      "balance": 217534,
-      "total_earned": 217534,
+      "balance": 218034,
+      "total_earned": 218034,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1796483070332,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 217534,
+          "after": 218034,
+          "meta": {
+            "date": "2026-12-05"
+          }
+        },
         {
           "time": 1795246573235,
           "type": "income",
@@ -817,18 +860,6 @@
             "skin_id": "biting_lip_turtle",
             "rarity": 3
           }
-        },
-        {
-          "time": 1793016373358,
-          "type": "income",
-          "reason": "gacha_duplicate",
-          "amount": 300,
-          "before": 213778,
-          "after": 214078,
-          "meta": {
-            "skin_id": "tear_turtle",
-            "rarity": 3
-          }
         }
       ],
       "sign": {
@@ -837,13 +868,51 @@
         "first_reward_claimed": true,
         "first_fate_reward_claimed": true
       },
-      "first_interaction_reward_date": "2026-10-26"
+      "first_interaction_reward_date": "2026-12-05"
     },
     "items": {
-      "ruozhi_fate": 16,
+      "ruozhi_fate": 85,
       "nameless_ruozhi": 0
     },
     "item_ledger": [
+      {
+        "time": 1796483089925,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 3,
+        "before": 82,
+        "after": 85,
+        "reason": "achievement_unlock",
+        "meta": {
+          "achievement_id": "praise_proud_once"
+        }
+      },
+      {
+        "time": 1796483070332,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 52,
+        "after": 82,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 40,
+          "last_engagement_date": "2026-10-26",
+          "date": "2026-12-05"
+        }
+      },
+      {
+        "time": 1796483070329,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 36,
+        "before": 16,
+        "after": 52,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      },
       {
         "time": 1795246573270,
         "type": "income",
@@ -1070,44 +1139,6 @@
         "meta": {
           "accumulated_hours": 72
         }
-      },
-      {
-        "time": 1790683586379,
-        "type": "expense",
-        "item_id": "ruozhi_fate",
-        "amount": 30,
-        "before": 55,
-        "after": 25,
-        "reason": "gacha_draw",
-        "meta": {
-          "count": 10
-        }
-      },
-      {
-        "time": 1790683582212,
-        "type": "expense",
-        "item_id": "ruozhi_fate",
-        "amount": 30,
-        "before": 85,
-        "after": 55,
-        "reason": "gacha_draw",
-        "meta": {
-          "count": 10
-        }
-      },
-      {
-        "time": 1790683576991,
-        "type": "income",
-        "item_id": "ruozhi_fate",
-        "amount": 30,
-        "before": 55,
-        "after": 85,
-        "reason": "comeback_reward",
-        "meta": {
-          "inactive_days": 12,
-          "last_engagement_date": "2026-09-17",
-          "date": "2026-09-29"
-        }
       }
     ],
     "item_daily": {
@@ -1126,10 +1157,88 @@
       }
     },
     "engagement": {
-      "last_date": "2026-10-26"
+      "last_date": "2026-12-05"
     }
   },
   "recent_events": [
+    {
+      "time": 1796483089926,
+      "user_id": "2848037891",
+      "display_name": "代理人战争",
+      "event_id": "praise",
+      "branch_id": "proud",
+      "summary": "小若汁骄傲地抬起脑袋，像是在等代理人战争再夸一次。",
+      "effects_text": "心情+7，好感+4，贡献+4，经验+14",
+      "effects": {
+        "satiety": 0,
+        "mood": 7,
+        "health": 0,
+        "favorability": 4,
+        "contribution": 4,
+        "experience": 14
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [
+        {
+          "id": "praise_proud_once",
+          "name": "越夸越骄傲",
+          "description": "触发 1 次夸奖事件的骄傲分支",
+          "unlocked": true,
+          "unlocked_at": 1796483089926,
+          "current_count": 1,
+          "target_count": 1,
+          "progress_text": "1 / 1",
+          "rarity": 3,
+          "rarity_stars": "⭐⭐⭐",
+          "rarity_class": "rarity-3",
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "ruozhi_fate",
+              "amount": 3,
+              "message": "成就奖励：若汁之缘 ×3"
+            },
+            {
+              "type": "unlock_skin",
+              "skin_id": "flushed_turtle",
+              "skin_name": "害羞小若汁",
+              "message": "解锁三星皮肤「害羞小若汁」。"
+            }
+          ],
+          "message": "达成成就「越夸越骄傲」 ⭐⭐⭐"
+        }
+      ],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1796483070333,
+      "user_id": "2848037891",
+      "display_name": "代理人战争",
+      "event_id": "praise",
+      "branch_id": "happy",
+      "summary": "小若汁被代理人战争夸得很开心，尾巴轻轻晃了晃。",
+      "effects_text": "心情+5，好感+3，贡献+3，经验+13",
+      "effects": {
+        "satiety": 0,
+        "mood": 5,
+        "health": 0,
+        "favorability": 3,
+        "contribution": 3,
+        "experience": 13
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 218034
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 36
+    },
     {
       "time": 1793016351606,
       "user_id": "2848037891",
@@ -1337,87 +1446,12 @@
       "level_rewards": [],
       "achievements": [],
       "auto_production_collect": 35
-    },
-    {
-      "time": 1789351219195,
-      "user_id": "2848037891",
-      "display_name": "Cissia最强",
-      "event_id": "feed",
-      "branch_id": "starving",
-      "summary": "小若汁已经饿得没力气了，Cissia最强及时投喂后，它埋头吃了很久才缓过来。",
-      "effects_text": "饱食+18，心情+8，健康+4，好感+8，贡献+7，经验+17，升级到 Lv.5",
-      "effects": {
-        "satiety": 18,
-        "mood": 8,
-        "health": 4,
-        "favorability": 8,
-        "contribution": 7,
-        "experience": 17
-      },
-      "level_ups": [
-        {
-          "level": 5,
-          "need": 160
-        }
-      ],
-      "bonus_experience": 10,
-      "first_interaction_reward": {
-        "reward": 500,
-        "balance": 105231
-      },
-      "level_rewards": [
-        {
-          "level": 5,
-          "reward": 1000,
-          "receiver": {
-            "user_id": "2848037891",
-            "display_name": "Cissia最强"
-          },
-          "special_rewards": [
-            {
-              "type": "unlock_skin",
-              "level": 5,
-              "skin_id": "neutral_turtle",
-              "skin_name": "无语小若汁",
-              "applied": true
-            }
-          ]
-        }
-      ],
-      "achievements": [],
-      "auto_production_collect": 34
-    },
-    {
-      "time": 1789100474699,
-      "user_id": "2848037891",
-      "display_name": "Cissia最强",
-      "event_id": "feed",
-      "branch_id": "starving",
-      "summary": "小若汁已经饿得没力气了，Cissia最强及时投喂后，它埋头吃了很久才缓过来。",
-      "effects_text": "饱食+18，心情+8，健康+4，好感+8，贡献+7，经验+17",
-      "effects": {
-        "satiety": 18,
-        "mood": 8,
-        "health": 4,
-        "favorability": 8,
-        "contribution": 7,
-        "experience": 17
-      },
-      "level_ups": [],
-      "bonus_experience": 10,
-      "first_interaction_reward": {
-        "reward": 500,
-        "balance": 92331
-      },
-      "level_rewards": [],
-      "achievements": [],
-      "auto_production_collect": 35
     }
   ],
   "daily": {
-    "date": "2026-10-26",
-    "event_count": 1,
-    "bonus_event_count": 1
+    "date": "2026-12-05",
+    "event_count": 2,
+    "bonus_event_count": 2
   },
   "processed_messages": {
     "event:1257087581": 1784809997775,
@@ -1457,7 +1491,9 @@
     "event:887392428": 1791936587303,
     "event:1452191886": 1792033427256,
     "event:1333398993": 1792301054963,
-    "event:1057200511": 1793016351605
+    "event:1057200511": 1793016351605,
+    "event:-1248328958": 1796483070326,
+    "event:408082617": 1796483089924
   },
   "skin_sessions": {
     "active": null
@@ -1470,7 +1506,7 @@
     "migrated_at": 1784809997772
   },
   "created_at": 1784809997772,
-  "updated_at": 1795483829237,
+  "updated_at": 1796569696188,
   "gacha": {
     "since_four_plus": 8,
     "since_five": 8,
@@ -1519,11 +1555,11 @@
   },
   "production": {
     "started_at": 1785141760301,
-    "last_settled_at": 1795483829237,
-    "accumulated_ms": 259200000,
-    "progress": 36.31139553262659,
-    "total_produced": 725,
-    "last_collected_at": 1793016351606
+    "last_settled_at": 1796569696188,
+    "accumulated_ms": 86625859,
+    "progress": 12.25631480487727,
+    "total_produced": 761,
+    "last_collected_at": 1796483070329
   },
   "travel": {
     "unlocked_location_ids": [
