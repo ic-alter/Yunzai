@@ -3,12 +3,12 @@
   "user_id": "1701620499",
   "pet": {
     "level": 1,
-    "experience": 11,
+    "experience": 21,
     "satiety": 5,
-    "mood": 71,
+    "mood": 61,
     "health": 80,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1796783693566,
+    "satiety_decay_at": 1796914525704,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
@@ -47,30 +47,43 @@
       }
     ],
     "weight": 0,
-    "weight_decay_at": 1796776330024,
-    "health_decay_at": 1796783693566
+    "weight_decay_at": 1796905930024,
+    "health_decay_at": 1796914525704
   },
   "profile": {
-    "favorability": 1,
+    "favorability": -17,
     "weekly_contribution": 0,
     "total_contribution": 1,
     "last_display_name": "Foral",
     "first_joined_at": 1785158895674,
-    "last_active_at": 1796783693566,
+    "last_active_at": 1796914525705,
     "daily": {
-      "date": "2026-12-09",
-      "event_count": 0,
-      "same_event_counts": {},
-      "negative_shared_impact": 0
+      "date": "2026-12-10",
+      "event_count": 1,
+      "same_event_counts": {
+        "jue": 1
+      },
+      "negative_shared_impact": 10
     },
     "weekly": {
       "week": "2026-W50"
     },
     "currency": {
-      "balance": 1975,
-      "total_earned": 1975,
+      "balance": 2475,
+      "total_earned": 2475,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1796914525709,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1975,
+          "after": 2475,
+          "meta": {
+            "date": "2026-12-10"
+          }
+        },
         {
           "time": 1785745899922,
           "type": "income",
@@ -175,13 +188,39 @@
         "first_reward_claimed": false,
         "first_fate_reward_claimed": false
       },
-      "first_interaction_reward_date": "2026-07-27"
+      "first_interaction_reward_date": "2026-12-10"
     },
     "items": {
-      "ruozhi_fate": 10,
+      "ruozhi_fate": 70,
       "nameless_ruozhi": 0
     },
     "item_ledger": [
+      {
+        "time": 1796914525709,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 40,
+        "after": 70,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 136,
+          "last_engagement_date": "2026-07-27",
+          "date": "2026-12-10"
+        }
+      },
+      {
+        "time": 1796914525707,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 10,
+        "after": 40,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      },
       {
         "time": 1785745899937,
         "type": "income",
@@ -258,9 +297,38 @@
         "completed_levels": 0,
         "amount": 0
       }
+    },
+    "engagement": {
+      "last_date": "2026-12-10"
     }
   },
   "recent_events": [
+    {
+      "time": 1796914525710,
+      "user_id": "1701620499",
+      "display_name": "Foral",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "心情-10，好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -10,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 2475
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 30
+    },
     {
       "time": 1785160155289,
       "user_id": "1701620499",
@@ -289,12 +357,13 @@
     }
   ],
   "daily": {
-    "date": "2026-07-27",
+    "date": "2026-12-10",
     "event_count": 1,
     "bonus_event_count": 1
   },
   "processed_messages": {
-    "event:1179624247": 1785160155283
+    "event:1179624247": 1785160155283,
+    "event:1476971881": 1796914525705
   },
   "skin_sessions": {
     "active": null
@@ -307,13 +376,14 @@
     "migrated_at": 1785158895674
   },
   "created_at": 1785158895674,
-  "updated_at": 1796783693566,
+  "updated_at": 1796914525710,
   "production": {
     "started_at": 1785158895674,
-    "last_settled_at": 1796783693566,
-    "accumulated_ms": 259200000,
-    "progress": 30.026680747013163,
-    "total_produced": 0
+    "last_settled_at": 1796914525707,
+    "accumulated_ms": 0,
+    "progress": 0.026680747013163142,
+    "total_produced": 30,
+    "last_collected_at": 1796914525707
   },
   "travel": {
     "unlocked_location_ids": [],
