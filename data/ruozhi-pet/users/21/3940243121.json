@@ -3,24 +3,27 @@
   "user_id": "3940243121",
   "pet": {
     "level": 1,
-    "experience": 23,
+    "experience": 93,
     "satiety": 5,
-    "mood": 63,
+    "mood": 23,
     "health": 82,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1796885548440,
+    "satiety_decay_at": 1797410562914,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
       "angel_turtle",
       "wink_turtle",
       "nervous_turtle",
-      "downcast_sweat_turtle"
+      "downcast_sweat_turtle",
+      "angry_turtle"
     ],
     "level_reward_records": {},
     "achievement_stats": {
       "event_branch_count:sleep:good_night": 1,
-      "event_branch_count:sleep:good_night:last_at": 1795495764658
+      "event_branch_count:sleep:good_night:last_at": 1795495764658,
+      "pet_stat_drop_count:mood:40": 1,
+      "pet_stat_drop_count:mood:40:last_at": 1797361172812
     },
     "achievement_records": {
       "sleep_good_night": {
@@ -45,9 +48,38 @@
             "message": "解锁三星皮肤「冒汗小若汁」。"
           }
         ]
+      },
+      "mood_low_once": {
+        "id": "mood_low_once",
+        "name": "气鼓鼓",
+        "rarity": 2,
+        "time": 1797361172814,
+        "actor_name": "翻糊饼香草丝希格雯",
+        "stat_key": "pet_stat_drop_count:mood:40",
+        "count": 1,
+        "rewards": [
+          {
+            "type": "item",
+            "item_id": "ruozhi_fate",
+            "amount": 3,
+            "message": "成就奖励：若汁之缘 ×3"
+          },
+          {
+            "type": "unlock_skin",
+            "skin_id": "angry_turtle",
+            "skin_name": "生气小若汁",
+            "message": "解锁二星皮肤「生气小若汁」。"
+          }
+        ]
       }
     },
     "unlock_records": [
+      {
+        "skin_id": "angry_turtle",
+        "reason": "achievement",
+        "time": 1797361172814,
+        "achievement_id": "mood_low_once"
+      },
       {
         "skin_id": "downcast_sweat_turtle",
         "reason": "achievement",
@@ -80,31 +112,83 @@
         "time": 1795495764649
       }
     ],
-    "weight": 19,
-    "weight_decay_at": 1796871376549,
-    "health_decay_at": 1796885548440
+    "weight": 7,
+    "weight_decay_at": 1797389776549,
+    "health_decay_at": 1797410562914
   },
   "profile": {
-    "favorability": -15,
+    "favorability": -100,
     "weekly_contribution": 0,
     "total_contribution": 3,
     "last_display_name": "翻糊饼香草丝希格雯",
     "first_joined_at": 1795495764649,
-    "last_active_at": 1796885548440,
+    "last_active_at": 1797410562914,
     "daily": {
-      "date": "2026-12-10",
-      "event_count": 0,
-      "same_event_counts": {},
-      "negative_shared_impact": 0
+      "date": "2026-12-16",
+      "event_count": 3,
+      "same_event_counts": {
+        "jue": 3
+      },
+      "negative_shared_impact": 20
     },
     "weekly": {
-      "week": "2026-W50"
+      "week": "2026-W51"
     },
     "items": {
-      "ruozhi_fate": 33,
+      "ruozhi_fate": 104,
       "nameless_ruozhi": 0
     },
     "item_ledger": [
+      {
+        "time": 1797361172812,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 3,
+        "before": 101,
+        "after": 104,
+        "reason": "achievement_unlock",
+        "meta": {
+          "achievement_id": "mood_low_once"
+        }
+      },
+      {
+        "time": 1797361172811,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 10,
+        "before": 91,
+        "after": 101,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 27.936
+        }
+      },
+      {
+        "time": 1797260602875,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 61,
+        "after": 91,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 14,
+          "last_engagement_date": "2026-11-30",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "time": 1797260602871,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 28,
+        "before": 33,
+        "after": 61,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      },
       {
         "time": 1796050599108,
         "type": "income",
@@ -140,10 +224,32 @@
       }
     },
     "currency": {
-      "balance": 1000,
-      "total_earned": 1000,
+      "balance": 2000,
+      "total_earned": 2000,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1797361172814,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1500,
+          "after": 2000,
+          "meta": {
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "time": 1797260602875,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1000,
+          "after": 1500,
+          "meta": {
+            "date": "2026-12-14"
+          }
+        },
         {
           "time": 1796050599110,
           "type": "income",
@@ -173,13 +279,209 @@
         "first_reward_claimed": false,
         "first_fate_reward_claimed": false
       },
-      "first_interaction_reward_date": "2026-11-30"
+      "first_interaction_reward_date": "2026-12-16"
     },
     "engagement": {
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-16"
     }
   },
   "recent_events": [
+    {
+      "time": 1797361211688,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": 0,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1797361195274,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "心情-10，好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -10,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1797361172815,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "心情-10，好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -10,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 2000
+      },
+      "level_rewards": [],
+      "achievements": [
+        {
+          "id": "mood_low_once",
+          "name": "气鼓鼓",
+          "description": "让小若汁的心情降到 40 以下 1 次",
+          "unlocked": true,
+          "unlocked_at": 1797361172814,
+          "current_count": 1,
+          "target_count": 1,
+          "progress_text": "1 / 1",
+          "rarity": 2,
+          "rarity_stars": "⭐⭐",
+          "rarity_class": "rarity-2",
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "ruozhi_fate",
+              "amount": 3,
+              "message": "成就奖励：若汁之缘 ×3"
+            },
+            {
+              "type": "unlock_skin",
+              "skin_id": "angry_turtle",
+              "skin_name": "生气小若汁",
+              "message": "解锁二星皮肤「生气小若汁」。"
+            }
+          ],
+          "message": "达成成就「气鼓鼓」 ⭐⭐"
+        }
+      ],
+      "auto_production_collect": 10
+    },
+    {
+      "time": 1797260792034,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": 0,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1797260781400,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": 0,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1797260617959,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "心情-10，好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -10,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": null,
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 0
+    },
+    {
+      "time": 1797260602876,
+      "user_id": "3940243121",
+      "display_name": "翻糊饼香草丝希格雯",
+      "event_id": "jue",
+      "branch_id": "bad_mood_reject",
+      "summary": "小若汁现在完全没有这种心情，立刻缩进龟壳并记住了这次冒犯。",
+      "effects_text": "心情-10，好感-18，经验+10",
+      "effects": {
+        "satiety": 0,
+        "mood": -10,
+        "health": 0,
+        "favorability": -18,
+        "contribution": 0,
+        "experience": 10
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 1500
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 28
+    },
     {
       "time": 1796050599111,
       "user_id": "3940243121",
@@ -263,13 +565,20 @@
     }
   ],
   "daily": {
-    "date": "2026-11-30",
-    "event_count": 1,
-    "bonus_event_count": 1
+    "date": "2026-12-16",
+    "event_count": 3,
+    "bonus_event_count": 3
   },
   "processed_messages": {
     "event:-1084750001": 1795495764653,
-    "event:1890622134": 1796050599106
+    "event:1890622134": 1796050599106,
+    "event:222094884": 1797260602867,
+    "event:-1458765875": 1797260617958,
+    "event:1170663868": 1797260781399,
+    "event:735666446": 1797260792033,
+    "event:-1017326054": 1797361172809,
+    "event:-666033713": 1797361195273,
+    "event:2070609586": 1797361211686
   },
   "skin_sessions": {
     "active": null
@@ -282,14 +591,14 @@
     "migrated_at": 1795495764649
   },
   "created_at": 1795495764649,
-  "updated_at": 1796885548440,
+  "updated_at": 1797410562914,
   "production": {
     "started_at": 1795495764649,
-    "last_settled_at": 1796885548440,
-    "accumulated_ms": 259200000,
-    "progress": 28.658980696512895,
-    "total_produced": 30,
-    "last_collected_at": 1796050599108
+    "last_settled_at": 1797410562914,
+    "accumulated_ms": 49390103,
+    "progress": 5.688190606566072,
+    "total_produced": 68,
+    "last_collected_at": 1797361172811
   },
   "travel": {
     "unlocked_location_ids": [],

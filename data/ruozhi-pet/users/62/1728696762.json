@@ -3,12 +3,12 @@
   "user_id": "1728696762",
   "pet": {
     "level": 1,
-    "experience": 33,
+    "experience": 46,
     "satiety": 5,
-    "mood": 73,
+    "mood": 78,
     "health": 80,
     "current_skin_id": "default_smile_turtle",
-    "satiety_decay_at": 1796885548682,
+    "satiety_decay_at": 1797410563150,
     "unlocked_skin_ids": [
       "default_smile_turtle",
       "grin_turtle",
@@ -47,30 +47,56 @@
       }
     ],
     "weight": 0,
-    "weight_decay_at": 1796862729848,
-    "health_decay_at": 1796885548682
+    "weight_decay_at": 1797381129848,
+    "health_decay_at": 1797410563150
   },
   "profile": {
-    "favorability": 4,
-    "weekly_contribution": 0,
-    "total_contribution": 3,
-    "last_display_name": "滔家家主",
+    "favorability": 7,
+    "weekly_contribution": 3,
+    "total_contribution": 6,
+    "last_display_name": "科学家们重新算了一笔账",
     "first_joined_at": 1785168231099,
-    "last_active_at": 1796885548682,
+    "last_active_at": 1797410563150,
     "daily": {
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "event_count": 0,
       "same_event_counts": {},
       "negative_shared_impact": 0
     },
     "weekly": {
-      "week": "2026-W50"
+      "week": "2026-W51"
     },
     "items": {
-      "ruozhi_fate": 88,
+      "ruozhi_fate": 146,
       "nameless_ruozhi": 0
     },
     "item_ledger": [
+      {
+        "time": 1797328843866,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 30,
+        "before": 116,
+        "after": 146,
+        "reason": "comeback_reward",
+        "meta": {
+          "inactive_days": 71,
+          "last_engagement_date": "2026-10-05",
+          "date": "2026-12-15"
+        }
+      },
+      {
+        "time": 1797328843864,
+        "type": "income",
+        "item_id": "ruozhi_fate",
+        "amount": 28,
+        "before": 88,
+        "after": 116,
+        "reason": "pet_production_interaction_auto_collect",
+        "meta": {
+          "accumulated_hours": 72
+        }
+      },
       {
         "time": 1791174571482,
         "type": "income",
@@ -120,10 +146,21 @@
       }
     },
     "currency": {
-      "balance": 1500,
-      "total_earned": 1500,
+      "balance": 2000,
+      "total_earned": 2000,
       "total_spent": 0,
       "ledger": [
+        {
+          "time": 1797328843866,
+          "type": "income",
+          "reason": "daily_first_interaction",
+          "amount": 500,
+          "before": 1500,
+          "after": 2000,
+          "meta": {
+            "date": "2026-12-15"
+          }
+        },
         {
           "time": 1791174571482,
           "type": "income",
@@ -164,13 +201,39 @@
         "first_reward_claimed": false,
         "first_fate_reward_claimed": false
       },
-      "first_interaction_reward_date": "2026-10-05"
+      "first_interaction_reward_date": "2026-12-15"
     },
     "engagement": {
-      "last_date": "2026-10-05"
+      "last_date": "2026-12-15"
     }
   },
   "recent_events": [
+    {
+      "time": 1797328843866,
+      "user_id": "1728696762",
+      "display_name": "科学家们重新算了一笔账",
+      "event_id": "praise",
+      "branch_id": "happy",
+      "summary": "小若汁被科学家们重新算了一笔账夸得很开心，尾巴轻轻晃了晃。",
+      "effects_text": "心情+5，好感+3，贡献+3，经验+13",
+      "effects": {
+        "satiety": 0,
+        "mood": 5,
+        "health": 0,
+        "favorability": 3,
+        "contribution": 3,
+        "experience": 13
+      },
+      "level_ups": [],
+      "bonus_experience": 10,
+      "first_interaction_reward": {
+        "reward": 500,
+        "balance": 2000
+      },
+      "level_rewards": [],
+      "achievements": [],
+      "auto_production_collect": 28
+    },
     {
       "time": 1791174571483,
       "user_id": "1728696762",
@@ -251,14 +314,15 @@
     }
   ],
   "daily": {
-    "date": "2026-10-05",
+    "date": "2026-12-15",
     "event_count": 1,
     "bonus_event_count": 1
   },
   "processed_messages": {
     "event:1750122352": 1785168231104,
     "event:214975789": 1786104909981,
-    "event:991756610": 1791174571479
+    "event:991756610": 1791174571479,
+    "event:-1474426905": 1797328843863
   },
   "skin_sessions": {
     "active": null
@@ -271,14 +335,14 @@
     "migrated_at": 1785168231099
   },
   "created_at": 1785168231099,
-  "updated_at": 1796885548682,
+  "updated_at": 1797410563150,
   "production": {
     "started_at": 1785168231099,
-    "last_settled_at": 1796885548682,
-    "accumulated_ms": 259200000,
-    "progress": 28.66111014740001,
-    "total_produced": 58,
-    "last_collected_at": 1791174571481
+    "last_settled_at": 1797410563150,
+    "accumulated_ms": 81719286,
+    "progress": 9.588820667494574,
+    "total_produced": 86,
+    "last_collected_at": 1797328843864
   },
   "travel": {
     "unlocked_location_ids": [],
